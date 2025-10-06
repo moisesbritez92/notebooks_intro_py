@@ -1,0 +1,6 @@
+.venv/
+.ipynb_checkpoints
+__pycache__/
+*.pyc
+examen_2/
+Exam_01_B.ipynb
