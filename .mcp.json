@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notebooklm": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:/Users/moise/Documents/notebooklm-mcp/dist/index.js"
+      ],
+      "env": {}
+    }
+  }
+}
